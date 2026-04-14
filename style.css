@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+    align-items: center;
+    background-color: blueviolet;
+}
+
+input {
+    padding: 5px;
+}
+
+button {
+    padding: 5px 10px;
+    margin-left: 5px;
+    background-color: brown;
+    
+
+}
+
+li {
+    margin-top: 8px;
+}
